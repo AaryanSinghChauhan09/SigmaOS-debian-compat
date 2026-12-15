@@ -15,22 +15,16 @@ use sigmaos_debian_compat::{
     check_deb_deps_static, generate_multiarch_ldconf, LsbRelease, MultiarchTriple,
 };
 
+const USAGE: &str = "sigmaos-debian-compat — Debian application compatibility for SigmaOS";
+
 fn usage() -> ! {
-    eprintln!("sigmaos-debian-compat — Debian application compatibility for SigmaOS");
-    eprintln!();
-    eprintln!("USAGE:");
-    eprintln!("  sigmaos-debian-compat lsb-release debian 12");
-    eprintln!("  sigmaos-debian-compat lsb-release ubuntu 22.04");
-    eprintln!("  sigmaos-debian-compat multiarch amd64");
-    eprintln!("  sigmaos-debian-compat ldconf");
-    eprintln!("  sigmaos-debian-compat check-deps libc6 libssl3 zlib1g");
-    eprintln!();
-    eprintln!("COMMANDS:");
-    eprintln!("  lsb-release DISTRO VERSION  Print LSB release data for a Debian/Ubuntu version");
-    eprintln!("  multiarch ARCH              Print multiarch info for a Debian arch (e.g. amd64)");
-    eprintln!("  ldconf                      Print ld.so.conf.d snippet for all multiarch paths");
-    eprintln!("  check-deps PKG...           Check whether Debian packages have Arch equivalents");
-    process::exit(1);
+    eprintln!("{USAGE}");
+    std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() {
@@ -38,7 +32,7 @@ fn main() {
 
     match args.as_slice() {
         [] => usage(),
-        [h] if h == "--help" || h == "-h" => usage(),
+        [h] if h == "--help" || h == "-h" => help(),
 
         // lsb-release debian 12
         [cmd, distro, version] if cmd == "lsb-release" => match distro.to_lowercase().as_str() {
