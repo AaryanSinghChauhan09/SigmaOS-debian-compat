@@ -14,7 +14,7 @@ Use this skill whenever modifying `SigmaOS-debian-compat` code, manifests, tests
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
 - **Provides:** `debian-app-compat`, `lsb-compat`, `multiarch-paths`
 - **Depends On:** None declared
-- **Test Evidence:** Unit tested (AAA pattern)
+- **Test Evidence:** Unit tested (AAA pattern); `tests/build-deb.sh` green — installs as `/usr/bin/sigmaos-debian-compat`
 - **Next Milestone:** ISO integration
 
 ## 2. Source of Truth
