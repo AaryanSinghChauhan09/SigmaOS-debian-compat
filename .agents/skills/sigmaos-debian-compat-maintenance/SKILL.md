@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-compat-maintenance
-description: Maintain SigmaOS-debian-compat (system): Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
+description: "Maintain SigmaOS-debian-compat (system): Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks."
 ---
 
 # SigmaOS-debian-compat Maintenance & Parity Skill
