@@ -12,5 +12,5 @@ depends_on = []
 
 [maturity]
 status = "Production"
-test_evidence = "Unit tested (AAA pattern)"
+test_evidence = "Unit tested (AAA pattern); tests/build-deb.sh: dpkg-deb pack + --help"
 next_milestone = "ISO integration"
