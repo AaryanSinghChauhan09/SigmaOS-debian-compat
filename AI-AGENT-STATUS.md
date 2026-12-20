@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-debian-compat
 - **Description:** Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
-- **Implementation:** Rust crate — 2 source file(s), ~808 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~802 LOC
 - **Language:** rust · **Maturity:** Production
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** fix(deb): strip ELF payload and repair changelog test (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
@@ -43,3 +43,7 @@ Fleet-wide rules (apply to every change in this repo):
 - Never commit secrets/keys/tokens — env vars or a secret manager only.
 - Component docs live in the GitHub Wiki; this file is generated status,
   not prose documentation.
+- SigmaOS ships Arch-derived and Debian-derived (trixie) tracks. For
+  Debian-edition work follow the readiness gates in `STATUS.md`
+  (§4.1/§4.1a): d-i preseed parity, `--dry-run`-first destructive ops,
+  lintian/piuparts gates, signed `InRelease`, snapshot pinning.
