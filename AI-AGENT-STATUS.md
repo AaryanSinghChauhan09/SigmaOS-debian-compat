@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-debian-compat
 - **Description:** Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
-- **Implementation:** Rust crate — 2 source file(s), ~802 LOC
+- **Implementation:** Rust — 3 source file(s), ~869 LOC + 3 shell script(s), ~191 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
