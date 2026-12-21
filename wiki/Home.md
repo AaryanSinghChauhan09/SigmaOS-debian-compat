@@ -4,7 +4,7 @@ Debian application compatibility layer for SigmaOS: LSB compliance, multiarch li
 
 ## Overview
 
-`SigmaOS-debian-compat` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-debian-compat` — Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
