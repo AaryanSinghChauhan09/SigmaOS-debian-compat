@@ -1,6 +1,6 @@
 # SigmaOS-debian-compat Component Wiki
 
-Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
+Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks
 
 ## Overview
 
