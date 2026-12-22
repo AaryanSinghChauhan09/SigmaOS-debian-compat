@@ -6,7 +6,7 @@ Debian application compatibility layer for SigmaOS: LSB compliance, multiarch li
 
 SigmaOS-debian-compat is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** stable
 
-**Provides:** `debian-app-compat` `lsb-compat` `multiarch-paths`
+**Provides:** `debian-app-compat`, `lsb-compat`, `multiarch-paths`
 
 **Depends on:** (none)
 
