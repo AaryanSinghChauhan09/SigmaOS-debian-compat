@@ -18,6 +18,12 @@ cargo run -- sigmaos-debian-compat --help
 
 Part of the SigmaOS component fleet. See the repository wiki for documentation.
 
+## What's next
+
+- Declared next milestone: ISO integration
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
