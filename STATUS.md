@@ -93,6 +93,17 @@ systems:
    current as Debian point releases land; bump `COMPONENT.toml`
    `next_milestone` when a gate flips.
 
+### Maintenance & R&D (Debian-like stability)
+
+- Track Debian `lsb-release`/multiarch/ldconfig stable behavior and backport
+  safe compatibility-shim semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every LSB/multiarch path vs. Debian
+  reference, with exit-code fidelity notes.
+- Regression watch: run compat checks on every Debian point release in CI;
+  record results in `wiki/Regression-matrix.md`.
+- Research: reproducible ldconfig shim generation and deterministic
+  library-path mapping for bit-identical runtime environments.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
