@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-debian-compat
 - **Description:** Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
 - **Implementation:** Rust — 3 source file(s), ~869 LOC + 3 shell script(s), ~191 LOC
-- **Language:** rust · **Maturity:** Production
+- **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add Debian-track readiness and maintenance notes to wiki (2026-12-23)
+- **Last commit:** chore(manifest): normalize maturity.status to canonical vocabulary (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Stable`
 - **Next milestone:** ISO integration
 - **Test evidence:** Unit tested (AAA pattern); tests/build-deb.sh: dpkg-deb pack + --help
 - Declared next milestone: ISO integration
