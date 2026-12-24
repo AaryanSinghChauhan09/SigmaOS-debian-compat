@@ -108,7 +108,7 @@ systems:
 
 ## What's next
 
-- **Declared maturity:** `Production`
+- **Declared maturity:** `Stable`
 - **Next milestone:** ISO integration
 - **Test evidence:** Unit tested (AAA pattern); tests/build-deb.sh: dpkg-deb pack + --help
 - Declared next milestone: ISO integration
