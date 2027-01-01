@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig s
- Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig s
+ SigmaOS component: Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig s
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
