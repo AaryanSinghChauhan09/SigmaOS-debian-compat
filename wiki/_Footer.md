@@ -1,0 +1,1 @@
+**SigmaOS-debian-compat** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

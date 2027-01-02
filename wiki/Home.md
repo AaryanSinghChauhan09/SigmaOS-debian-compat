@@ -2,34 +2,50 @@
 
 Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks.
 
-## Overview
-
-`SigmaOS-debian-compat` — Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. It follows the fleet-wide
-engineering principles: single responsibility, fail-fast errors, secure
-defaults, AAA-tested code, and SigmaOS identity only.
+**Status:** Stable · stability `stable` · rust · GPL-3.0-or-later
 
 ## Component Contract
 
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+- **Provides:** `debian-app-compat`, `lsb-compat`, `multiarch-paths`
+- **Depends on:** none declared
+- **Test evidence:** `Unit tested (AAA pattern); tests/build-deb.sh: dpkg-deb pack + --help`
+- **Next milestone:** ISO integration
+
+## Overview
+
+SigmaOS Debian application compatibility layer — LSB release info, multiarch paths, ldconfig shims, library mapping.
+
+## Packaging
+
+`scripts/build-deb.sh` builds the binary with cargo and packs it as
+`sigmaos-debian-compat_<ver>_<arch>.deb` via `dpkg-deb` for the SigmaOS
+Debian overlay (`SigmaOS-pkgs-deb`, suite `trixie-sigmaos`). Depends:
+`libc6`. `tests/build-deb.sh` verifies the package. Flags: `--debug`,
+`--output=DIR`, `--version=VER` (default `0.1.0-1` from `Cargo.toml`).
+
+## Usage
+
+```sh
+cargo run -- sigmaos-debian-compat --help
+```
+
+Part of the SigmaOS component fleet. See the repository wiki for documentation.
+
+## What's next
+
+- Declared next milestone: ISO integration
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
 
-## Debian-track readiness
+## Links
 
-Ships as a `sigmaos-*` `.deb` in the `trixie-sigmaos` apt overlay
-(`scripts/build-deb.sh`, `deb-lintian` CI gate). Open release gates —
-signed publish via `SigmaOS-pkgs-deb`, HTTPS hosting via
-`SIGMAOS_DEB_REPO_URL`, installed-system `apt install` +
-piuparts/autopkgtest verification — are tracked in `STATUS.md`
-"Debian-track readiness". Fleet release checklist: SigmaOS-meta
-`STATUS.md` "Debian-edition readiness".
-
-## Maintenance & R&D (Debian-like stability)
-
-- Track Debian `lsb-release`/multiarch/ldconfig stable behavior and backport safe compatibility-shim semantics compatible with SigmaOS identity.
-- Maintain a compatibility matrix: every LSB/multiarch path vs. Debian reference, with exit-code fidelity notes.
-- Regression watch: run compat checks on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
-- Research: reproducible ldconfig shim generation and deterministic library-path mapping for bit-identical runtime environments.
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
