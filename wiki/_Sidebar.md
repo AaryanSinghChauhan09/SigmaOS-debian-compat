@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [debian-compat_Wiki](debian-compat_Wiki.md) — SigmaOS-debian-compat Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-debian-compat — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-debian-compat — Regression Matrix
 - [SIGMAOS-DEBIAN-COMPAT_Wiki](SIGMAOS-DEBIAN-COMPAT_Wiki.md) — SigmaOS-SigmaOS-debian-compat Component Wiki
 
